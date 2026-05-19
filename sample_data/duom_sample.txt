@@ -1,0 +1,8 @@
+{{marsrutas=101}{sustojimo data=2018-01-02}{Masinos tipas=van}{svoris=120.5}}
+{{marsrutas=101}{sustojimo data=2018-01-02}{Masinos tipas=van}{svoris=80.0}}
+{{marsrutas=101}{sustojimo data=2018-01-03}{Masinos tipas=van}{svoris=210.0}}
+{{marsrutas=102}{sustojimo data=2018-01-02}{Masinos tipas=van}{svoris=95.5}}
+{{marsrutas=102}{sustojimo data=2018-01-02}{Masinos tipas=van}{svoris=140.0}}
+{{marsrutas=102}{sustojimo data=2018-01-03}{Masinos tipas=van}{svoris=300.0}}
+{{marsrutas=103}{sustojimo data=2018-01-02}{Masinos tipas=truck}{svoris=500.0}}
+{{marsrutas=103}{sustojimo data=2018-01-03}{Masinos tipas=van}{svoris=175.0}}
